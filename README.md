@@ -12,7 +12,7 @@ longer needed.
 | Mod | Author | Licence | Source | Files here |
 |---|---|---|---|---|
 | Touch'n Motion 1.0.5 (Fabric: 26.3, 26.2, 26.1.2, 1.21.11, 1.21.1) | STRadaT | GPL-3.0 ([text](LICENSES/GPL-3.0.txt)) | the source link on its [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/touch-and-motion) | [mods/touch-n-motion/1.0.5](mods/touch-n-motion/1.0.5) |
-| Traveler's Titles 1.0.0 (Fabric: 26.3, 26.2, 26.1, 1.21.11) | Astryxion | LGPL-3.0 ([text](LICENSES/LGPL-3.0.txt), with [GPL-3.0](LICENSES/GPL-3.0.txt)) | [astryxion/Travelers-Titles](https://github.com/astryxion/Travelers-Titles) | [mods/travelers-titles/1.0.0](mods/travelers-titles/1.0.0) |
+| Traveler's Titles 1.0.0 (Fabric: 26.4, 26.3, 26.2, 26.1, 1.21.11) | Astryxion | LGPL-3.0 ([text](LICENSES/LGPL-3.0.txt), with [GPL-3.0](LICENSES/GPL-3.0.txt)) | [astryxion/Travelers-Titles](https://github.com/astryxion/Travelers-Titles) | [mods/travelers-titles/1.0.0](mods/travelers-titles/1.0.0) |
 
 ## AI disclosure
 
