@@ -1,10 +1,10 @@
 # AI disclosure
 
-Hiveko, last updated 17 December 2026
+Hiveko, last updated 29 December 2026
 
 ## In short
 
-I use AI as a tool in my Minecraft projects: my mods, resource packs and modpacks. I work with Claude, Anthropic's AI model, on the technical side, mostly code.
+I use AI as a tool in my Minecraft projects: my mods, resource packs and modpacks. I work with Claude, from Anthropic, and Codex, from OpenAI, on the technical side, mostly code.
 
 The ideas are all mine. What each project is for, what it should do and how it should work are my decisions. So is what goes into a modpack, how it is set up, how things should look and feel, and whether something is ready to be published or not. Nothing is released on Modrinth before I have tested it in game.
 
@@ -22,11 +22,12 @@ I decide when something is publicly released on Modrinth. Reports to other mod a
 
 ## How I use AI
 
-Claude does technical work, following my instructions:
+Claude and Codex share the technical work, following my instructions:
 
-- **Code:** it writes and changes the code of my mods, and checks that it compiles before anything is built.
-- **Ports and updates:** it carries mods over to new Minecraft versions and keeps the mod lists of my modpacks up to date, changelog included.
-- **Finding causes:** when something breaks, it reads logs, crash reports and the code of other mods to find out why.
+- **Code:** they write and change the code of my mods, and check that it compiles before anything is built.
+- **Reviews:** they also check each other's code.
+- **Ports and updates:** they carry mods over to new Minecraft versions and keep the mod lists of my modpacks up to date, changelog included.
+- **Finding causes:** when something breaks, they read logs, crash reports and the code of other mods to find out why.
 - **Tools:** scripts that build and check my projects.
 - **Translations:** first drafts, which I correct.
 - **Reports to other mod authors:** drafts that I read, change if needed and send myself.
