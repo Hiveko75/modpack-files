@@ -1,4 +1,4 @@
-# Vanilla Finest files
+# Modpack Files
 
 Unmodified copies of mods used by the [Vanilla Finest](https://modrinth.com/modpack/vanilla-finest-survival)
 modpacks that are not on Modrinth. Modrinth modpacks may only download files from Modrinth, GitHub or
