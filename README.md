@@ -6,17 +6,21 @@ GitLab, so these files are kept here instead of inside each modpack. The packs l
 fixed commit (raw.githubusercontent.com), and the Modrinth App downloads it when a pack is installed.
 
 The files are the authors' own builds, not changed in any way. Each one stays under its author's
-licence (each Traveler's Titles jar also contains its own licence file). When a mod becomes available on Modrinth, the packs switch to it and its copy here is no
+licence (each Traveler's Titles and Iris & Oculus Additions jar also contains its own licence file). When a mod becomes available on Modrinth, the packs switch to it and its copy here is no
 longer needed.
 
 | Mod | Author | Licence | Source | Files here |
 |---|---|---|---|---|
 | Touch'n Motion 1.0.5 (Fabric: 26.3, 26.2, 26.1.2, 1.21.11, 1.21.1) | STRadaT | GPL-3.0 ([text](LICENSES/GPL-3.0.txt)) | [victorkozhokin/emf-compat](https://github.com/victorkozhokin/emf-compat/tree/main/extensions/touch_n_motion), linked from its [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/touch-and-motion) | [mods/touch-n-motion/1.0.5](mods/touch-n-motion/1.0.5) |
 | Traveler's Titles 1.0.0 (Fabric: 26.4, 26.3, 26.2, 26.1, 1.21.11) | Astryxion | LGPL-3.0 ([text](LICENSES/LGPL-3.0.txt), with [GPL-3.0](LICENSES/GPL-3.0.txt)) | [astryxion/Travelers-Titles](https://github.com/astryxion/Travelers-Titles) | [mods/travelers-titles/1.0.0](mods/travelers-titles/1.0.0) |
+| Iris & Oculus Additions 1.7.1 (Fabric: 26.4.1, 26.2, 26.1.2, 1.21.11, 1.21.1) and 1.4.0 (Fabric: 26.3) | SpacEagle17 | AGPL-3.0 ([text](LICENSES/AGPL-3.0.txt)) | [SpacEagle17/IrisAdditions](https://github.com/SpacEagle17/IrisAdditions), downloaded from its [CurseForge page](https://www.curseforge.com/minecraft/mc-mods/iris-additions) | [mods/iris-additions/1.7.1](mods/iris-additions/1.7.1), [mods/iris-additions/1.4.0](mods/iris-additions/1.4.0) |
 
 Astryxion's Traveler's Titles is based on the original mod by YUNGNICKYOUNG
 ([YUNG-GANG/Travelers-Titles](https://github.com/YUNG-GANG/Travelers-Titles), LGPL-3.0). Each of its jars also contains
 the [Reflections](https://github.com/ronmamo/reflections) 0.10.2 library by ronmamo (WTFPL and Apache-2.0).
+
+Each Iris & Oculus Additions jar also contains the [MixinExtras](https://github.com/LlamaLad7/MixinExtras) 0.5.5 library by
+LlamaLad7 (MIT) and the licence texts of Iris.
 
 ## AI disclosure
 
